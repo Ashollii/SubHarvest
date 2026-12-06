@@ -1,8 +1,8 @@
 {
- "updated_at_utc": "2026-12-06 03:57 UTC",
+ "updated_at_utc": "2026-12-06 13:25 UTC",
  "channels": 23,
- "configs": 297,
- "proxies": 685,
+ "configs": 300,
+ "proxies": 725,
  "per_channel": {
   "v2ray_configs": {
    "configs": 215,
@@ -11,7 +11,7 @@
   },
   "ConfigYab_FREE": {
    "configs": 0,
-   "proxies": 255,
+   "proxies": 288,
    "error": null
   },
   "v2FreeHub": {
@@ -21,17 +21,17 @@
   },
   "ProxyMTProto": {
    "configs": 0,
-   "proxies": 42,
+   "proxies": 29,
    "error": null
   },
   "Lion_MTProto": {
    "configs": 0,
-   "proxies": 48,
+   "proxies": 47,
    "error": null
   },
   "mtp_roto": {
    "configs": 0,
-   "proxies": 28,
+   "proxies": 37,
    "error": null
   },
   "tgmtproto": {
@@ -41,7 +41,7 @@
   },
   "proxytelegram": {
    "configs": 0,
-   "proxies": 47,
+   "proxies": 50,
    "error": null
   },
   "V2range": {
@@ -51,17 +51,17 @@
   },
   "irproxy": {
    "configs": 0,
-   "proxies": 47,
+   "proxies": 50,
    "error": null
   },
   "iRoProxy": {
    "configs": 0,
-   "proxies": 34,
+   "proxies": 31,
    "error": null
   },
   "Proxy_Qavi": {
    "configs": 0,
-   "proxies": 48,
+   "proxies": 49,
    "error": null
   },
   "ProxyDaemi": {
@@ -70,8 +70,8 @@
    "error": null
   },
   "persianvpnhub": {
-   "configs": 5,
-   "proxies": 15,
+   "configs": 1,
+   "proxies": 17,
    "error": null
   },
   "TirexNet": {
@@ -81,7 +81,7 @@
   },
   "ShadowProxy66": {
    "configs": 0,
-   "proxies": 59,
+   "proxies": 114,
    "error": null
   },
   "oxnet_ir": {
@@ -91,7 +91,7 @@
   },
   "Moris_Proxy": {
    "configs": 0,
-   "proxies": 39,
+   "proxies": 57,
    "error": null
   },
   "best_internet_iran": {
@@ -110,7 +110,7 @@
    "error": null
   },
   "ffreecoffee": {
-   "configs": 52,
+   "configs": 59,
    "proxies": 0,
    "error": null
   },
