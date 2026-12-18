@@ -1,8 +1,8 @@
 {
- "updated_at_utc": "2026-12-17 23:36 UTC",
+ "updated_at_utc": "2026-12-18 05:15 UTC",
  "channels": 23,
- "configs": 367,
- "proxies": 626,
+ "configs": 377,
+ "proxies": 611,
  "per_channel": {
   "v2ray_configs": {
    "configs": 215,
@@ -21,7 +21,7 @@
   },
   "ProxyMTProto": {
    "configs": 0,
-   "proxies": 38,
+   "proxies": 35,
    "error": null
   },
   "Lion_MTProto": {
@@ -70,8 +70,8 @@
    "error": null
   },
   "persianvpnhub": {
-   "configs": 10,
-   "proxies": 10,
+   "configs": 20,
+   "proxies": 0,
    "error": null
   },
   "TirexNet": {
@@ -101,7 +101,7 @@
   },
   "internet_azad_2026": {
    "configs": 0,
-   "proxies": 123,
+   "proxies": 108,
    "error": null
   },
   "mitivpn": {
