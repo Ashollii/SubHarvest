@@ -1,8 +1,8 @@
 {
- "updated_at_utc": "2026-12-19 20:14 UTC",
+ "updated_at_utc": "2026-12-19 23:02 UTC",
  "channels": 23,
- "configs": 351,
- "proxies": 572,
+ "configs": 347,
+ "proxies": 582,
  "per_channel": {
   "v2ray_configs": {
    "configs": 215,
@@ -21,7 +21,7 @@
   },
   "ProxyMTProto": {
    "configs": 0,
-   "proxies": 43,
+   "proxies": 44,
    "error": null
   },
   "Lion_MTProto": {
@@ -70,7 +70,7 @@
    "error": null
   },
   "persianvpnhub": {
-   "configs": 17,
+   "configs": 20,
    "proxies": 0,
    "error": null
   },
@@ -81,7 +81,7 @@
   },
   "ShadowProxy66": {
    "configs": 0,
-   "proxies": 59,
+   "proxies": 0,
    "error": null
   },
   "oxnet_ir": {
@@ -101,7 +101,7 @@
   },
   "internet_azad_2026": {
    "configs": 0,
-   "proxies": 129,
+   "proxies": 147,
    "error": null
   },
   "mitivpn": {
@@ -110,7 +110,7 @@
    "error": null
   },
   "ffreecoffee": {
-   "configs": 102,
+   "configs": 95,
    "proxies": 0,
    "error": null
   },
