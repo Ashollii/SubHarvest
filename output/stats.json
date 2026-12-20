@@ -1,8 +1,8 @@
 {
- "updated_at_utc": "2026-12-20 19:18 UTC",
+ "updated_at_utc": "2026-12-20 23:29 UTC",
  "channels": 23,
- "configs": 336,
- "proxies": 653,
+ "configs": 327,
+ "proxies": 627,
  "per_channel": {
   "v2ray_configs": {
    "configs": 215,
@@ -11,7 +11,7 @@
   },
   "ConfigYab_FREE": {
    "configs": 0,
-   "proxies": 253,
+   "proxies": 218,
    "error": null
   },
   "v2FreeHub": {
@@ -21,17 +21,17 @@
   },
   "ProxyMTProto": {
    "configs": 0,
-   "proxies": 42,
+   "proxies": 43,
    "error": null
   },
   "Lion_MTProto": {
    "configs": 0,
-   "proxies": 54,
+   "proxies": 52,
    "error": null
   },
   "mtp_roto": {
    "configs": 0,
-   "proxies": 41,
+   "proxies": 42,
    "error": null
   },
   "tgmtproto": {
@@ -41,7 +41,7 @@
   },
   "proxytelegram": {
    "configs": 0,
-   "proxies": 45,
+   "proxies": 47,
    "error": null
   },
   "V2range": {
@@ -51,7 +51,7 @@
   },
   "irproxy": {
    "configs": 0,
-   "proxies": 45,
+   "proxies": 47,
    "error": null
   },
   "iRoProxy": {
@@ -110,7 +110,7 @@
    "error": null
   },
   "ffreecoffee": {
-   "configs": 84,
+   "configs": 75,
    "proxies": 0,
    "error": null
   },
