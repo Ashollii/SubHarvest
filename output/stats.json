@@ -1,8 +1,8 @@
 {
- "updated_at_utc": "2026-12-20 23:29 UTC",
+ "updated_at_utc": "2026-12-21 05:31 UTC",
  "channels": 23,
- "configs": 327,
- "proxies": 627,
+ "configs": 313,
+ "proxies": 632,
  "per_channel": {
   "v2ray_configs": {
    "configs": 215,
@@ -21,7 +21,7 @@
   },
   "ProxyMTProto": {
    "configs": 0,
-   "proxies": 43,
+   "proxies": 42,
    "error": null
   },
   "Lion_MTProto": {
@@ -70,8 +70,8 @@
    "error": null
   },
   "persianvpnhub": {
-   "configs": 20,
-   "proxies": 0,
+   "configs": 11,
+   "proxies": 8,
    "error": null
   },
   "TirexNet": {
@@ -110,7 +110,7 @@
    "error": null
   },
   "ffreecoffee": {
-   "configs": 75,
+   "configs": 70,
    "proxies": 0,
    "error": null
   },
