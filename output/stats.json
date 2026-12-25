@@ -1,8 +1,8 @@
 {
- "updated_at_utc": "2026-12-24 21:16 UTC",
+ "updated_at_utc": "2026-12-25 01:22 UTC",
  "channels": 23,
- "configs": 345,
- "proxies": 694,
+ "configs": 360,
+ "proxies": 677,
  "per_channel": {
   "v2ray_configs": {
    "configs": 215,
@@ -31,7 +31,7 @@
   },
   "mtp_roto": {
    "configs": 0,
-   "proxies": 28,
+   "proxies": 29,
    "error": null
   },
   "tgmtproto": {
@@ -41,7 +41,7 @@
   },
   "proxytelegram": {
    "configs": 0,
-   "proxies": 53,
+   "proxies": 50,
    "error": null
   },
   "V2range": {
@@ -51,7 +51,7 @@
   },
   "irproxy": {
    "configs": 0,
-   "proxies": 53,
+   "proxies": 50,
    "error": null
   },
   "iRoProxy": {
@@ -70,8 +70,8 @@
    "error": null
   },
   "persianvpnhub": {
-   "configs": 0,
-   "proxies": 20,
+   "configs": 16,
+   "proxies": 4,
    "error": null
   },
   "TirexNet": {
@@ -81,7 +81,7 @@
   },
   "ShadowProxy66": {
    "configs": 0,
-   "proxies": 95,
+   "proxies": 49,
    "error": null
   },
   "oxnet_ir": {
@@ -101,7 +101,7 @@
   },
   "internet_azad_2026": {
    "configs": 0,
-   "proxies": 186,
+   "proxies": 189,
    "error": null
   },
   "mitivpn": {
@@ -110,7 +110,7 @@
    "error": null
   },
   "ffreecoffee": {
-   "configs": 113,
+   "configs": 112,
    "proxies": 0,
    "error": null
   },
