@@ -1,8 +1,8 @@
 {
- "updated_at_utc": "2027-01-02 03:26 UTC",
+ "updated_at_utc": "2027-01-02 11:26 UTC",
  "channels": 23,
- "configs": 275,
- "proxies": 671,
+ "configs": 286,
+ "proxies": 580,
  "per_channel": {
   "v2ray_configs": {
    "configs": 215,
@@ -11,7 +11,7 @@
   },
   "ConfigYab_FREE": {
    "configs": 0,
-   "proxies": 301,
+   "proxies": 215,
    "error": null
   },
   "v2FreeHub": {
@@ -21,7 +21,7 @@
   },
   "ProxyMTProto": {
    "configs": 0,
-   "proxies": 41,
+   "proxies": 37,
    "error": null
   },
   "Lion_MTProto": {
@@ -31,7 +31,7 @@
   },
   "mtp_roto": {
    "configs": 0,
-   "proxies": 0,
+   "proxies": 13,
    "error": null
   },
   "tgmtproto": {
@@ -40,8 +40,8 @@
    "error": null
   },
   "proxytelegram": {
-   "configs": 0,
-   "proxies": 40,
+   "configs": 4,
+   "proxies": 27,
    "error": null
   },
   "V2range": {
@@ -50,13 +50,13 @@
    "error": null
   },
   "irproxy": {
-   "configs": 0,
-   "proxies": 40,
+   "configs": 4,
+   "proxies": 27,
    "error": null
   },
   "iRoProxy": {
    "configs": 0,
-   "proxies": 24,
+   "proxies": 27,
    "error": null
   },
   "Proxy_Qavi": {
@@ -70,13 +70,13 @@
    "error": null
   },
   "persianvpnhub": {
-   "configs": 11,
-   "proxies": 8,
+   "configs": 0,
+   "proxies": 20,
    "error": null
   },
   "TirexNet": {
    "configs": 0,
-   "proxies": 10,
+   "proxies": 1,
    "error": null
   },
   "ShadowProxy66": {
@@ -90,18 +90,18 @@
    "error": null
   },
   "Moris_Proxy": {
-   "configs": 0,
-   "proxies": 47,
+   "configs": 2,
+   "proxies": 39,
    "error": null
   },
   "best_internet_iran": {
    "configs": 0,
-   "proxies": 41,
+   "proxies": 33,
    "error": null
   },
   "internet_azad_2026": {
    "configs": 17,
-   "proxies": 60,
+   "proxies": 67,
    "error": null
   },
   "mitivpn": {
@@ -110,12 +110,12 @@
    "error": null
   },
   "ffreecoffee": {
-   "configs": 29,
+   "configs": 46,
    "proxies": 4,
    "error": null
   },
   "almasserver": {
-   "configs": 3,
+   "configs": 2,
    "proxies": 0,
    "error": null
   }
